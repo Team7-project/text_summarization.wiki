@@ -3,11 +3,11 @@ Welcome to the text_summarization wiki!
 ![team (2)](https://user-images.githubusercontent.com/65137803/81512937-9bb08800-92f2-11ea-8abf-d78d5d406883.jpg)
 
 Team Members:
-Shreyas Damle
-Rhea Rai
-Karandeep Singh Multani
-Helee Rana
-Jasmeet Kaur Ubhi
+# Shreyas Damle,
+# Rhea Rai,
+# Karandeep Singh Multani.
+# Helee Rana,
+# Jasmeet Kaur Ubhi
 
 
 [Presentation 1](https://docs.google.com/presentation/d/1wVNJjEhgRS2PKqh61HEH8G5rMQejGYiKkv1yjXjSs18/edit?ts=5e4dd592#slide=id.g6fe861b3d1_1_25)
