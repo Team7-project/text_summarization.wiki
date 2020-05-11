@@ -2,13 +2,15 @@
 
 ![team (2)](https://user-images.githubusercontent.com/65137803/81512937-9bb08800-92f2-11ea-8abf-d78d5d406883.jpg)
 
-Team Members:
+### Team Members:
 * Shreyas Damle: sd57132n@pace.edu (Scrum Master)
 * Rhea Rai: rhea.p.rai@pace.edu (Backend developer)
 * Karandeep Singh Multani: km74230n@pace.edu
 * Helee Rana: hr28113n@pace.edu (Backend developer)
 * Jasmeet Kaur Ubhi: ju50752n@pace.edu (Frontend developer)
 
+
+### Presentations
 
 [Presentation 1](https://docs.google.com/presentation/d/1wVNJjEhgRS2PKqh61HEH8G5rMQejGYiKkv1yjXjSs18/edit?ts=5e4dd592#slide=id.g6fe861b3d1_1_25)
 
