@@ -17,6 +17,7 @@ Our web application summarizes the word document uploaded by users and automatic
 * Bootstrap (front-end)
 * Python (middleware business logic)
 * Django (python MVC framework)
+* sqlite3 (database)
 
 ### Presentations
 
