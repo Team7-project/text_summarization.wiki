@@ -29,3 +29,7 @@ Our web application summarizes the word document uploaded by users and automatic
 
 ### Source Code:
 
+
+### Communication:
+* Zoom
+* Gmail
