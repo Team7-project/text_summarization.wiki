@@ -18,6 +18,11 @@ Our web application summarizes the word document uploaded by users and automatic
 * Python (middleware business logic)
 * Django (python MVC framework)
 * sqlite3 (database)
+* Anaconda Navigator (Jupyter NoteBook)
+* NLTK (NLP Library)
+* PyPDF2 (pdf to text)
+* Pdfminer (pdf to text)
+
 
 ### Presentations
 
