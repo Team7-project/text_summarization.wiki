@@ -11,7 +11,7 @@
 
 
 ### Project Description:
-Our web application 
+Our web application summarizes the word document uploaded by users and automatically generated questions and answers to the particular selected topic.
 
 ### Technologies Used:
 * Bootstrap (front-end)
