@@ -9,6 +9,12 @@
 * Helee Rana: hr28113n@pace.edu (Backend developer)
 * Jasmeet Kaur Ubhi: ju50752n@pace.edu (Frontend developer)
 
+### Project Description:
+
+### Technologies Used:
+* Bootstrap (front-end)
+* Python (middleware business logic)
+* Django (python MVC framework)
 
 ### Presentations
 
