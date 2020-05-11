@@ -4,10 +4,11 @@
 
 ### Team Members:
 * Shreyas Damle: sd57132n@pace.edu (Scrum Master)
-* Rhea Rai: rhea.p.rai@pace.edu (Backend developer)
-* Karandeep Singh Multani: km74230n@pace.edu (quiz provider)
-* Helee Rana: hr28113n@pace.edu (Backend developer)
 * Jasmeet Kaur Ubhi: ju50752n@pace.edu (Frontend developer)
+* Rhea Rai: rhea.p.rai@pace.edu (Backend developer)
+* Karandeep Singh Multani: km74230n@pace.edu 
+* Helee Rana: hr28113n@pace.edu (Backend developer)
+
 
 ### Project Description:
 Our web application 
